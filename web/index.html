@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제주 빈틈지도 AI — 22종 교차 생활 인프라·수용력 사전 판정</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>제주 빈틈지도 AI — 22종 교차 생활 인프라·수용력 사전 판정</h1>
+      <p class="tag">22종 공공데이터 · 12도구 · T7 자동 신뢰 검수 — 제주 43개 읍면동(40개 분석 단위)의 생활 인프라 빈틈·4계절 수용력·권장 상한을 사전에 판정합니다.</p>
+    </div>
+    <div class="mode" id="mode" aria-live="polite"></div>
+  </header>
+
+  <main>
+    <form id="askForm" class="ask" autocomplete="off">
+      <label for="q">어느 지역·계절·분야의 생활 인프라 빈틈과 수용력을 사전 판정할까요?</label>
+      <div class="row">
+        <input id="q" name="q" type="text" maxlength="300" placeholder="예: 성산읍 봄 민박 6명 공급 판정 / 비 오는 여름 뚜벅이 동네 추천" required>
+        <button type="submit" id="go">판정하기</button>
+      </div>
+      <div class="options">
+        <label class="ai"><input type="checkbox" id="useAi"> AI로 질문 이해하기 <span class="opt">(선택)</span></label>
+        <span id="aiNote" class="note"></span>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="예시 질문"></div>
+    </form>
+
+    <section id="results" aria-live="polite" aria-label="답변">
+      <p class="empty" id="empty">위의 예시 질문을 눌러 보세요. 모든 판정 첫머리에는 쉬운 2줄 결론과 T7 사전 판정 정직 고지(공개 통계·예보 기반, 예약·통제 권한 없음, 기준일·수집 범위)가 함께 표시됩니다.</p>
+    </section>
+
+    <section class="data" aria-labelledby="dataTitle">
+      <h2 id="dataTitle">연동 데이터 현황 (허브 7종 + 무료 공개 외부 15종 = 22종)</h2>
+      <div id="dataTable"></div>
+      <p class="note">개별 일반 업소명·전화번호·대표자명은 어디에도 노출하지 않고 읍면동 집계와 공공 지정 시설만 표시합니다. 원천은 제주데이터허브·공공데이터포털·법무부 통계입니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>이 도구는 정치·정책의 옳고 그름을 판단하지 않습니다. 숫자는 코드가 계산하며, AI는 질문 이해와 쉬운 설명에만 쓰이고 숫자 검증을 통과한 문장만 표시됩니다.</p>
+  </footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

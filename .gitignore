@@ -1,0 +1,39 @@
+# ── 비밀값: 키가 담긴 .env 는 절대 커밋하지 않는다 ──
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+*.secret
+
+# ── 파이썬 산출물 ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# ── 실행 캐시·스냅샷 (허브 원본 응답·생성 데이터) ──
+.jeju_agent_cache/
+snapshots/
+**/snapshots/
+*.sqlite
+*.db
+
+# ── 대회 배포 원본 자료 (재배포 금지) ──
+제주데이터허브 데이터목록_20261105.xlsx
+제주빅데이터센터_예시데이터 및 컬럼확인용.xlsx
+
+# ── OS·편집기 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,3 @@
+# 선택(AI 모드): Anthropic 공식 SDK. 설치하지 않아도 규칙 모드로 모든 기능이 동작합니다.
+# 2.10.0에서 llm.py가 쓰는 이름(오류 클래스 9종, messages.create의 output_config 인자)을 확인했습니다.
+anthropic>=2.10,<3
